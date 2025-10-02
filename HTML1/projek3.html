@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Centered Text Example</title>
+<style>
+  body, html {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+  header {
+    background-color: rgb(238, 241, 241);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 200px 20px;
+    text-align: center;
+  }
+  header ::before{
+    top: 0;
+    left: 0ch;
+    background-color: rgba(0, 0, 0, 0.9);
+    position: absolute;
+    height: 100%;
+    width: 100%;
+  }
+  header ::after{
+    background-color: yellow;
+    background-position: center;
+    
+  }
+  h1.judul {
+    font-weight: bold;
+    margin: 0;
+    font-size: 2rem;
+  }
+  .display {
+    font-weight: bold;
+    font-size: 1.5rem;
+  }
+  p {
+    margin-top: 10px;
+    font-size: 1rem;
+  }
+  .button-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+  }
+  button {
+    font-size: 1rem;
+    height: 50px;
+    width: 120px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 20px;
+    border: none;
+    transition: background-color 0.3s ease;
+  }
+  button.pink {
+    background-color: #dd368f;
+    color: rgb(255, 255, 255);
+  }
+  button.pink:hover {
+    background-color: green;
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+  button.yellow {
+    background-color: yellow;
+    color: black;
+  }
+  button.yellow:hover {
+    background-color: green;
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+  .row{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .row .logo{
+    margin: 20px;
+    width: 100%;
+    max-width: 350px;
+  }
+  .logo img{
+    height: 90px;
+    margin-bottom: 20px;
+  }
+  h3{
+    margin-bottom: 15px;
+  }
+  .logo{
+    /* background-color: rgb(244, 244, 244); */
+    padding: 30px;
+    border-radius: 10px;
+  }
+  .bottom-section{
+    background-color: yellow
+  }
+  .more{
+    cursor: pointer;
+    transform: scale(1.0);
+    transition: background-color 0.3 ease;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h1 class="judul">Creativity Is A Wild Mind &</h1>
+    <h1 class="display">A Disciplined Eye</h1>
+    <p>Free html5 templates Made by <span style="color: red;">freethml5.co</span></p>
+    <div class="button-container">
+      <button class="pink">View Demo</button>
+      <button class="yellow">Learn More</button>
+    </div>
+  </header>
+
+  <div class="bottom-section">
+      <div class="row">
+          <div class="logo">
+          <img src="assets/icon/blank-page.png" alt="">
+          <h3>Marketing</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis praesentium adipisci quo error assumenda reprehenderit magnam iusto sint, quia alias!</p>
+          <!-- <p class="more">Learn More →</p>  -->
+        </div>
+        <div class="logo">
+            <img src="assets/icon/chat.png" alt="">
+            <h3>Search Enginee</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis praesentium adipisci quo error assumenda reprehenderit magnam iusto sint, quia alias!</p>
+        </div>
+        <div class="logo">
+            <img src="assets/icon/cloud-computing.png" alt="">
+            <h3>Earn Money</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis praesentium adipisci quo error assumenda reprehenderit magnam iusto sint, quia alias!</p>
+        </div>
+    </div>
+    <div class="row">
+        <div class="logo">
+            <img src="assets/icon/edit.png" alt="">
+            <h3>Entrepreneur</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis praesentium adipisci quo error assumenda reprehenderit magnam iusto sint, quia alias!</p>
+        </div>
+        <div class="logo">
+            <img src="assets/icon/file.png" alt="">
+            <h3>Stragic Plan</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis praesentium adipisci quo error assumenda reprehenderit magnam iusto sint, quia alias!</p>
+        </div>
+      <div class="logo">
+            <img src="assets/icon/files.png" alt="">
+            <h3>Support</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis praesentium adipisci quo error assumenda reprehenderit magnam iusto sint, quia alias!</p>
+        </div>
+    </div>
+  </div>
+</body>
+</html>
+

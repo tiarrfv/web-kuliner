@@ -1,0 +1,82 @@
+body{
+    background-image: url(../img/pngtree-wallpaper-tv-show-wallpapers-hd-panda-by-cartoon-dragon-image_2906331.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    /* background-attachment: fixed; */
+    height: 100vh;
+    background-size: cover;
+    padding: 0;
+    margin: 0;
+}
+.semua{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    height: 100vh;
+}
+p{
+    text-align: center;
+    justify-content: center;
+    display: flex;
+}
+.card-content{
+    /* text-align: center; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* display: flex; */
+    height: 450px;
+    width: 500px;
+    /* margin-top: 90px; */
+}
+.content-atas{
+    text-align: center;
+    background-image: url(../img/download.jpeg);
+    height: 150px;
+    width: 500px;
+    padding-top: 50px;
+}
+.content-bawah {
+    padding-bottom: 40px;
+}
+.content {
+    background-color: white;
+}
+.box{
+    border: 1px solid #ccc;
+    width: 200px;
+    padding: 3px 10px;
+    display: flex;
+    align-items: center;
+}
+.box svg {
+    margin: 0;
+    padding: 0px 5px;
+    /* color: rgb(255, 255, 255); */
+}
+.email{
+    text-align: center;
+    padding-top: 30px;
+    border: none;
+    display: flex;
+    justify-content: center;
+}
+.button{
+    text-align: center;
+    padding-top: 20px;
+}
+button{
+    height: 40px;
+    width: 150px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: blueviolet;
+}
+input:focus{
+    outline: none;
+}
+input{
+    background-color: transparent;
+    border: none;
+}

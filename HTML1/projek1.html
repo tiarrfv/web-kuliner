@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    header{
+        background-color: #333;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 100px 20px;
+        height: 50vh;
+        background-image: url(https://asset.kompas.com/crops/g8SifcfKap_t7B_jyjj3-4Q23z4=/58x0:643x390/1200x800/data/photo/2014/09/28/1026550SpongeBob-dkk1780x390.jpg) ;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        position: relative;
+    }
+    header::before {
+        content: '';
+        top: 0;
+        left: 0;
+        background-color: rgba(0,0,0,0.9);
+        position: absolute;
+        height: 100%;
+        width: 100%;
+    }
+    header .box {
+        z-index: 1;
+        text-align: center;
+    } 
+    header .box h1, p{
+         font-size: 2rem;
+        margin-bottom: 20px;
+        padding: 20px;
+    }
+    header .box p{
+        font-size: 2rem;
+      margin: 0 auto 10px;
+    }
+    header .box {
+        align-items: center;
+    }
+    header button:hover {
+        background-color: #0bd815;
+    }
+    .judul{
+        font-size: 5rem;
+    }
+    .btn{
+        background-color: #e74c3c;
+      color: white;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    .logo{
+        background-color: white;
+        padding: 30px;
+        /* border: 1px solid #000; */
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+    h3{
+        margin-bottom: 10px;
+    }
+    .logo img{
+        height: 60px;
+        margin-bottom: 15px;
+    }
+    p{
+        font-size: 1rem;
+        color: #666;
+    }
+    .row {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .row .logo {
+        margin: 10px;
+        width: 100%;
+        max-width: 350px;
+    }
+
+    @media (max-width: 768px) {
+        .row {
+            flex-direction: column;
+        }
+    }
+
+</style>
+<body>
+    <header>
+        <div class="box">
+            <h1 class="judul">YOUR FAVORITE ONE PAGE MULTI PURPOSE TEMPLATE</h1>
+            <P>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Enim, dolore ipsa iure reiciendis consectetur odit sint qui!</P>
+            <button  class="btn">FIND OUT MORE</button>
+        </div>
+    </header>
+    <form action="">
+        <div class="row">
+            <div class="logo">
+                <img src="assets/icon/edit.png" alt="">
+                <h3>EASILY CUSTOMISED</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quis, nihil!</p>
+            </div>
+            <div class="logo">
+                <img src="assets/icon/pc-monitor.png" alt="">
+                <h3>EASILY CUSTOMISED</h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nam, enim?</p>
+            </div>
+            <div class="logo">
+                <img src="assets/icon/light-bulb.png" alt="">
+                <h3>EASILY CUSTOMISED</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum, voluptates!</p>
+            </div>
+         </div>
+         <div class="row">
+            <div class="logo">
+                <img src="assets/icon/atom.png" alt="">
+                <h3>EASILY CUSTOMISED</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum, eligendi.</p>
+            </div>
+            <div class="logo">
+                <img src="assets/icon/portfolio.png" alt="">
+                <h3>EASILY CUSTOMISED</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam, maiores.</p>
+            </div>
+            <div class="logo">
+                <img src="assets/icon/cloud-computing.png" alt="">
+                <h3>EASILY CUSTOMISED</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sunt, earum.</p>
+            </div>
+        </div>
+    </form>
+</body>
+</html>

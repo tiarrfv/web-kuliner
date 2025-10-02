@@ -1,0 +1,136 @@
+body{
+    background-image: url(../img/download.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 100vh;
+    padding: 0;
+    margin: 0;
+    
+}   
+
+.card-content{
+    background-image: url(../img/download.jpeg);
+    width: 500px;
+    background-position: bottom;
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.7) 0px 5px 15px;
+}
+
+.semua{
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    height: 100vh;
+}
+.content-atas{
+    text-align: center;
+    color: white;
+}
+.create-account{
+    padding-right: 10px;
+    text-align: right;
+    padding-right: 20px;
+    cursor: pointer;
+}
+h1{
+    font-family: sans-serif;
+    padding-top: 50px;
+}
+.password{
+    width: 200px;
+    border-radius: 10px;
+}
+a{
+    margin-left: 50px;
+}
+.form-group{
+  display: grid;
+  /* text-align: center; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* padding-top: 30px; */
+  margin-bottom: 15px;
+  height: 30PX;
+}
+.box {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-image: linear-gradient(to right, #136397 , #1d8dd2);
+    padding: 3px 10px;
+    display: flex;
+    align-items: center;
+}
+.box2 {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-image: linear-gradient(to right, #136397 , #1d8dd2);
+    padding: 3px 10px;
+    display: flex;
+    align-items: center;
+}
+
+.box svg {
+    margin: 0;
+    padding: 0;
+    color: rgb(255, 255, 255);
+}
+input {
+    border: none;
+    margin-left: 10px;
+    background-color: transparent;
+}
+.username {
+    width: 200px;
+    border-radius: 10px ;
+    display: flex;
+    border: none;
+}
+
+.remember{
+    color: purple;
+    padding-top: 40px;
+    margin-bottom: 20px;
+    text-align: left;
+    padding-left: 130px;
+}
+.forgot{
+    cursor: pointer;
+    color: purple;
+    text-align: right;
+    padding-right: 20px;
+    cursor: pointer;
+    padding-bottom: 20px;
+}
+button{
+    height: 40px;
+    width: 150px;
+    font-size: 1rem;
+    background-color: purple;
+    color: white;
+    cursor: pointer;
+    border-radius: 10px;
+}
+button:hover{
+    background-color: green;
+}
+.content-bawah{
+    background-color: white;
+    height: 400px;
+    width: 500px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0 0 10px 10px;
+}
+
+ input:focus {
+      outline: none;
+    }
+
+::placeholder {
+  color: rgb(200, 200, 200);
+}

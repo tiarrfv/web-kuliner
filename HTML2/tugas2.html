@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html, body{
+            padding: 0;
+            margin: 0;
+        }
+        .content-atas{
+            display: flex; 
+            justify-content: center;
+            text-align: center;
+            align-items: center;
+        }
+        .star{
+            display: flex;
+            width: 50%;
+            padding-left: 30px;
+            font-size: 20px;
+            justify-content: start;
+        }   
+        .navbar{
+            display: flex;
+            width: 50%;
+            font-size: 20px ;
+            justify-content: end;
+            text-align: center;
+            align-items: center;
+            gap: 10px;
+            padding-right: 40px;
+        }
+        li{
+            list-style-type: none;
+
+        }
+        button{
+            height: 40px;
+            width: 100px;
+            border-radius: 5px;
+            cursor: pointer;
+            color: white;
+            background-color:rgb(255, 111, 0) ;
+        }
+        .buton{
+            height: 40px;
+            width: 140px;
+            border-radius: 5px;
+            cursor: pointer;
+            color: white;
+            background-color:rgb(255, 111, 0) ;
+        }
+        button:hover{
+            background-color: greenyellow;
+        }
+        .content-tengah{
+            display: flex;
+            justify-content: center;
+            margin-top: 90px;
+        }
+        .content-tengah1{
+            justify-content: center;
+            text-align: left;
+            width: 50%;
+            background-color: bisque;
+            height: 700px;
+            padding-left: 40px;
+
+        }
+        .content-tengah2{
+            padding-right: 0;
+        }
+        h1{
+            font-size: 80px;
+        }
+        
+        .text-left{
+            margin-left: 40px;
+            margin-top: 120px;
+        }
+    </style>
+</head>
+<body>
+    <div class="all-content">
+        <div class="content-atas">
+            <div class="star">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+                    <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>  
+                </svg>
+                <li>Startup</li>
+            </div>  
+            <ul class="navbar">
+                <li>Home</li>
+                <li>About</li>
+                <li>Service</li>
+                <li>Blog<li>
+                    <li>Contact<li>
+                        <button>Join Us</button>
+            </ul>
+        </div>
+        <div class="content-tengah">
+            <div class="content-tengah1">
+                <div class="text-left">
+                    <p style="color: rgb(186, 114, 20); font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">WE ARE NEW BUT DOING GREAT</p>
+                    <h1>We give the power back to the user</h1>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequatur reiciendis labore ad rem vero maiores consequuntur ea dolore libero et expedita, placeat numquam error reprehenderit repudiandae culpa odio veniam facere.</p>
+                    <button class="buton">Explore Us</button>
+                </div>
+            </div>
+            <div class="content-tengah2">
+                <img src="../HTML1/assets/img/template web 2/ezgif.com-gif-maker.jpg" alt="" style="height: 700px; width: 900px; object-fit: cover">
+            </div>
+        </div>
+        </div>
+</body>
+</html>

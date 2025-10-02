@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        header,
+        footer {
+            background-color: blue  ;
+            height: 70px;
+            top: 0;
+            left: 0;
+            width: 100%;
+
+        }
+
+        .header .card,
+        .footer .card {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .header .card p {
+            font-size: 20px;
+            color: aliceblue;
+        }
+
+        .container {
+            padding: 20px 20px;
+            height: calc(100vh - 180px);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .footer .card p {
+            font-size: large;
+            font-weight: bold;
+            color: aliceblue;
+        }
+        
+        .gambar {
+            margin: 10px;
+            border: 1px solid blanchedalmond;
+        }
+        .gambar img{
+            height: auto;
+            width: 500px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <div class="card">
+            <p>Daftar Buku Rekomendasi</p>
+        </div>
+    </header>
+    <div class="container">
+        <div class="gambar">
+            <img class="img" src="../HTML1/assets/img/download.jpeg" alt="">
+        </div>
+        <div class="gambar">
+            <img src="../HTML1/assets/img/buku.jpeg" class="img" alt="">
+        </div>
+        <div class="gambar">
+            <img src="../HTML1/assets/img/buku2.jpeg" class="img" alt="">
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="card">
+            <p>© 2023 Daftar Buku Rekomendasi</p>
+        </div>
+    </footer>
+</body>
+
+</html>

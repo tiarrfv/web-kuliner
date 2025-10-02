@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html, body{
+            padding: 0 ;
+            margin: 0;
+        }
+        .content-atas{
+            display: flex;
+            justify-content: center;
+            text-align: center;
+        }
+        .wrapper{
+             height: calc(30vh);
+        }
+        .ul-atas{
+            display: flex;
+            width: 50%;
+            justify-content: center;
+            padding: 10px;
+            gap: 15px;    
+        }
+        .gelapmode{
+            display: flex;
+            align-items: center;
+            width: 20%;
+            justify-content: right;
+        }
+        .navbar{
+            padding: 10px;
+        }
+        .people{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .content-2{
+            display: flex;
+            text-align: center;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+            container-type: inline-size;
+            min-height: 60vh;
+            height: 100%;
+        }
+        .content-tengah{
+            justify-content: center;
+            text-align: left;
+            width: 50%;
+            height: 50%;
+            margin-left: 150px;
+            /* display: flex; */
+        }
+        li{
+            list-style-type: none;
+            font-size: 20px;
+        }
+        a{
+            text-decoration: none;
+        }
+        a:hover{
+            background-color: aqua;
+        }
+        .button{
+            padding: 10px ;
+        }
+        .button-a{
+            cursor: pointer;
+            height: 45px;
+            width: 200px;
+            border-radius: 20px;
+            background-color: rgb(163, 163, 163);
+        }
+        .button-b{
+            cursor: pointer;
+            height: 45px;
+            width: 180px;
+            border-radius: 20px;
+            background-color: rgb(71, 69, 70);
+            color: white;
+            font: bold;
+        }
+        button:hover{
+            background-color: green;
+        }
+        .foto{
+            width: 50%;
+            align-items: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="semua">
+        <div class="content-atas">
+            <div class="people">
+                <img src="../HTML1/assets/img/person-circle.svg" alt="" style="height: 40px;">
+                <li>Marvel</li>
+            </div>
+            <ul class="ul-atas">
+                <li><a href="">About</a></li>
+                <li><a href="">Project</a></li>
+                <li><a href="">Resume</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+            <div class="gelapmode">
+                <img src="../HTML1/assets/img/moon-fill.svg" alt="" style="height: 40px;">
+                <li>Color Mode</li>
+            </div>
+        </div>
+        <div class="content-2">
+                <div class="content-tengah">
+                    <p>Welcome to My Portopolio Website!</p>
+                    <h1>Hey folks, I'm <span style="color: yellow;">Web Designer</span></h1>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Labore maiores eaque magni sit? Doloremque, fugiat consequatur? Perspiciatis dolores magnam adipisci animi enim quaerat tempora cumque. Deleniti blanditiis eum ad odit.</p>
+                    <div class="button">
+                        <button class="button-a"><i class="bi bi-file-earmark-break"></i>Download Resume</button>
+                        <button class="button-b">Get a free quote</button>
+                    </div>
+                </div>
+                <div class="foto">
+                    <img src="../HTML1/assets/img/template web 1/image.jpg" alt="" style="height: 300px; width: 300px; object-fit: cover; align-items: center;">
+                </div>
+        </div>
+    </div>
+</body>
+</html>

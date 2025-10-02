@@ -1,0 +1,37 @@
+ .button{
+    cursor: pointer;
+    background-color: #ffc0cb;
+    height: 30px;
+    width: 120px;
+ }
+
+ .full{
+    position: fixed;
+    height: 50vh;
+    width: 100vw;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    z-index: -1;
+}
+.wrapper {
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 40vh;
+}
+button:hover{
+    background-color: green;
+}
+.btn {
+    display: flex;
+    justify-content: center;
+}
+.konten {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+
+}

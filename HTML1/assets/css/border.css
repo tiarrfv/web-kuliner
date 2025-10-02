@@ -1,0 +1,116 @@
+.border-solid-4px{
+    border-width: 4px;
+    border-style: solid;
+}
+.border-solid-4pt{
+    border-width: 4pt;
+    border-style: solid;
+}
+.border-solid-thin{
+    border-width: thin;
+    border-style: solid;
+}
+.border-solid-medium{
+    border-width: medium;
+    border-style: solid;
+}
+.border-solid-thick{
+    border-width: thick;
+    border-style: solid;
+}
+.border-different-whidths{
+    border-bottom-width: 4px;
+    border-top-width: 10px;
+    border-left-width: 2px;
+    border-right-width: 15px;
+    border-style: solid;
+}
+.contoh1{
+    border-top: solid;
+    border-bottom: solid;
+    border-right: double;
+    border-left: dashed; 
+    width:300px;
+    height: 250px;
+    text-align: center;
+}
+.contoh1{
+    border-top-color: red;
+    border-right-color: blue;
+    border-left-color: yellow;
+    border-bottom-color: green;
+}
+.contoh1{
+    border-top-width: 6px;
+    border-right-width: 6px;
+    border-left-width: 6px;
+    border-bottom-width: 6px;
+}
+.contoh2{
+    border-top: dashed;
+    border-right: solid;
+    border-left: solid;
+    border-bottom: double;
+    width: 300px;
+    height: 250px;
+    text-align: center;
+}
+.contoh2{
+    border-top-width: 6px;
+    border-right-width: 6px;
+    border-left-width: 6px;
+    border-bottom-width: 6px;
+}
+.contoh2{
+    border-top-color: purple;
+    border-right-color: orangered;
+    border-left-color: brown;
+    border-bottom-color: yellow;
+}
+.box{
+    background-color: yellow;
+    width: 200px;
+    height: 100px;
+    padding: 20px;
+    border: 2px solid black;
+    margin: 20px;
+}
+.judul{
+    text-align: center;
+}
+.border1{
+    background-color: bisque;
+    width: 400px;
+    height: 200px;
+    display: flex;
+    margin-bottom: 10px;
+    justify-content: center;
+    text-align: center;
+}
+.border2{
+    background-color: pink;
+    width: 400px;
+    height: 200px;
+    display: flex;
+    margin-bottom: 10px;
+    justify-content: center;
+    text-align: center;
+}
+.border3{
+    background-color: aqua;
+    width: 400px;
+    height: 200px;
+    display: flex;
+    margin-bottom: 10px;
+    justify-content: center;
+    text-align: center;
+}
+.isibox{
+    background-color: green;
+    width: 300px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+    margin-bottom: 7px;
+}

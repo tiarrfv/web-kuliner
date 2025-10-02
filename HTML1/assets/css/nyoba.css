@@ -1,0 +1,56 @@
+.button {
+    color: aqua;
+    background-color: aqua;
+}
+
+.wrapper {
+    text-align: center;
+    background-color: aqua;
+}
+
+h1 {
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    background-color: aqua;
+    width: 150px;
+    height: 30px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: green;
+}
+
+.bbb {
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-repeat: no-repeat;
+}
+
+.full {
+    position: fixed;
+    height: 50vh;
+    width: 100vw;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.judul2 {
+    height: 80vh;
+    z-index: 1;
+    justify-content: center;
+    display: flex;
+    text-align: center;
+    align-items: center;
+}

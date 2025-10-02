@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .form-group {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .form-group label {
+            width: 150px;
+            text-align: left;
+        }
+        .radio-options {
+            display: flex;
+            flex-direction: column;
+        }
+        .checkbox-options{
+            display: flex;
+            flex-direction: column;
+        }
+        button {
+            padding: 10px;
+            border: none; 
+            border-radius: 10px;
+        }
+
+        button.blue  {
+            background-color: blue; 
+            color: white;
+        }
+        button.light  {
+            background-color: rgb(173, 173, 173); 
+            color: #000;
+        }
+        
+        button:hover{
+            background-color: rgb(108, 7, 170);
+            color: #fff;
+        }
+    </style>
+</head>
+<body style="background-color: #ccc; display: flex; align-items: center; justify-content: center; height: 100vh; background-image: url(https://cdn.pixabay.com/photo/2014/10/07/13/48/mountain-477832_1280.jpg);">
+
+    <!-- <form action="">
+        <div style="margin-bottom: 3px;">
+            <label for="">Nama</label>
+            <input type="text" name="" placeholder="Masukan Disini">
+        </div>
+        <div style="margin-bottom: 3px;">
+            <input type="radio" name="jk" value="l"> 
+            <label for="radio">L</label>
+            <input type="radio" name="jk" value="p">
+            <label for="">P</label>
+        </div>
+        <div>
+            <input type="checkbox">
+            <label for="">nama</label>
+        </div>
+        <div class="">
+            <textarea name="" id=""></textarea>
+        </div>
+        <input type="submit">
+        <div>
+            color :
+            <select name="" id="">
+                <option value="">red</option>
+                <option value="">blue</option>
+                <option value="">green</option>      
+            </select>
+        </div>
+    </form> -->
+    <div class="" style="">
+        <div style="background-color: white; height: auto; max-width:400px; width: auto; padding: 20px; border-radius: 10px;">
+            <form action="">
+                <div class="form-group">
+                    <label for="name">Nama:</label>
+                    <input type="text" name="name">
+                </div>
+                <div class="form-group">
+                    <label for="">Password:</label>
+                    <input type="password">
+                </div>
+                <div class="form-group">
+                    <label for="">City of Employment:</label>
+                    <input type="text">
+                </div>
+                <div class="form-group">
+                    <label for="">Web Server:</label>
+                    <select name="" id="">
+                        <option selected disabled hidden>-- Choose --</option>
+                        <option value="">1</option>
+                        <option value="">2</option>
+                    </select>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="">Pleace Specify your role</label>
+                    <div class="radio-options">
+                        <label>
+                            <input type="radio">Admin
+                        </label>
+                        <label for="">
+                            <input type="radio">Engineer
+                        </label>
+                        <label for="">
+                            <input type="radio">Manager
+                        </label>
+                        <label for="">
+                            <input type="radio">Guest
+                        </label>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="">Single Sign-on to the following</label>
+                    <div class="checkbox-options">
+                        <label for="">
+                            <input type="checkbox">mail
+                        </label>
+                        <label for="">
+                            <input type="checkbox">payroll
+                        </label>
+                        <label for="">
+                            <input type="checkbox">Self-service
+                        </label>
+                    </div>
+                </div>
+                <div class="" style="text-align: center;">
+                    <button type="submit" class="blue">Simpan</button>
+                    <button type="reset" class="light">Reset</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+</body>
+
+</html>

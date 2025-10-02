@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.min.css">
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+        }
+
+        .semua {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(255, 208, 0);
+            padding: 10px 20px;
+            gap: 20px;
+        }
+
+        .content {
+            display: flex;
+            align-items: center;
+        }
+
+        p {
+            padding: 10px;
+            font-size: 20px;
+        }
+
+        .menu-item {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 20px;
+            position: relative;
+        }
+
+        .list-item {
+            position: relative;
+            padding: 10px 0;
+            color: black;
+        }
+
+        li {
+            padding: 5px;
+        }
+
+        a:hover {
+            background-color: red;
+            transition: all 0.5s;
+            color: white;
+        }
+
+        a {
+            text-decoration: none;
+            /* color: black; */
+            /* padding: 10px 15px; */
+            font-weight: bold;
+            transition: 0.8;
+            /* white-space: nowrap; */
+        }
+
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            background-color: #2ec40c;
+            /* min-width: 160px; */
+            z-index: 1;
+        }
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .menu {
+            border: none;
+        }
+
+        .wrapper {
+            height: calc(100vh - 200px);
+        }
+
+        .dropdown-menu a {
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+        }
+
+        li:hover>.dropdown-menu {
+            display: flex;
+            flex-direction: column;
+
+        }
+
+        .footer-content {
+            background-color: rgb(255, 157, 0);
+            display: flex;
+            height: 400px;
+            padding: 20px 20px;
+        }
+
+        .footer1 {
+            width: 25%;
+            /* text-align: left; */
+            /* justify-content: center; */
+            margin-left: 20px;
+        }
+
+        .footer2 {
+            /* text-align: left; */
+            width: 25%;
+            margin-left: 50px;
+            /* padding-top: 10px; */
+        }
+
+        .footer2 ul {
+            margin-left: -45px;
+        }
+
+        .footer3 {
+            text-align: left;
+            width: 25%;
+            margin-left: 20px;
+        }
+
+        .footer4 {
+            width: 25%;
+            margin-left: 20px;
+        }
+
+        button {
+            background-color: yellow;
+            height: 40px;
+            width: 100px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: brown;
+        }
+
+        .telpon {
+
+            align-items: center;
+        }
+
+        .ml-2 {
+            margin-left: 12px;
+        }
+
+        li {
+            list-style: none;
+        }
+
+        .footer-bottom {
+            background-color: #2ec40c;
+            height: 50px;
+            justify-content: center;
+            text-align: center;
+            margin-top: -20px;
+            margin-bottom: -20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="semua">
+        <img src="../HTML1/assets/img/Koding_Akademi_Logo.original.jpg" alt="" style="height: 30px;">
+        <div class="content">
+            <ul class="menu-item">
+                <li class="dropdown">
+                    <a href="" class="menu">COURSE</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="">ROBOTICS</a></li>
+                        <li><a href="">CODING</a></li>
+                        <li><a href="">APP PROGAMMING</a></li>
+                        <li><a href="">ENGINEERING</a></li>
+                        <li><a href="">CODING BOOTCAMP</a></li>
+                    </ul>
+                </li>
+                <li><a href="">EVENTS</a></li>
+                <li><a href="">PROMO</a></li>
+                <li><a href="">PARTNERS</a></li>
+                <li><a href="">ABOUS US</a></li>
+                <li><a href="">DEVELOPMENT</a></li>
+                <li>
+                    <img src="https://img.icons8.com/?size=100&id=e4NkZ7kWAD7f&format=png&color=000000" alt=""
+                        style="height: 20px; width: 20px;">
+                </li>
+            </ul>
+        </div>
+        <div class="avatar" style="display: flex; align-items: center;">
+            <img src="../HTML1/assets/img/account_avatar_face_man_people_profile_user_icon_123197 (1).png" alt=""
+                height="20px" width="20px">
+            <p>Agung</p>
+        </div>
+    </div>
+    <div class="wrapper">
+    </div>
+    <footer>
+        <div class="footer-content">
+            <div class="footer1">
+                <img src="../HTML1/assets/img/Koding_Akademi_Logo.original.jpg" alt="" height="100px">
+                <p style="text-align: justify;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam quod
+                    explicabo libero obcaecati
+                    rerum recusandae voluptas. Dolores architecto omnis maxime, tenetur voluptatem repellat quisquam
+                    deserunt perferendis consectetur, tempore facilis beatae. </p>
+                <div style="margin: 10px;">
+                    <li>Follow Us <i class="bi bi-instagram ml-2"><i class="bi bi-facebook ml-2"></i></i><i
+                            class="bi bi-telegram ml-2"></i></li>
+                    <li>Share <i class="bi bi-instagram ml-2"></i><i class="bi bi-facebook ml-2"></i><i
+                            class="bi bi-telegram ml-2"></i></li>
+                </div>
+                <!-- <P>KODING AKADEMI 2021.ALL RIGHTS RESERVED</P> -->
+            </div>
+            <div class="footer2">
+                <h3>Whatsapp Us Now!</h3>
+                <ul>
+                    <li>
+                        <a href="">&phone;+6281234567891</a>
+                    </li>
+                    <li>QUICK LINK</li>
+                    <li>_______</li>
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Courses</li>
+                    <li>Careers</li>
+                    <li>FAQS</li>
+                </ul>
+            </div>
+            <div class="footer3">
+                <h3>Call Us Today!</h3>
+                <div class="telpon">
+                    <a href="">&#9742;+621234567891</a>
+                </div>
+                <li>OUR COURSES</li>
+                <li>_______</li>
+                <li>Robotic</li>
+                <li>Coding</li>
+                <li>App Progaming</li>
+                <li>Engineering</li>
+            </div>
+            <div class="footer4">
+                <h3>Email Us Anytime</h3>
+                <a href=""><i class="bi bi-envelope"></i>kodingakademi.id</a>
+                <li>CONTACT</li>
+                _______
+                <li><i class="bi bi-geo-alt-fill"></i>Jl.Tukad Batanghari No.55 Denpasar-Bali</li>
+                <li><i class="bi bi-geo-alt-fill"></i>Jl.Tenggilis Tengah III Q No.29 Surabaya-JAwa Timur </li>
+                <li>
+                    <a><i class="bi bi-whatsapp"></i>+621234567891</a>
+                </li>
+                <li>
+                    <a><i class="bi bi-envelope"></i>kodingakademi.id@gmail.com</a>
+                </li>
+                <li>
+                    <button>Contact Us</button>
+                </li>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2023 Koding Akademi. All Rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

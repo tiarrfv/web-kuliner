@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .block{
+        display: inline-block;
+        /* height: 100px; */
+        width: 100%;
+        padding: 10px;
+    }
+
+    .relative{
+        position: relative;
+        width: 150px;
+        height: 100px;
+        padding: 10px;
+    }
+
+
+    .b-10 {
+        border-radius: 10px;
+    }
+    .red{
+        background-color: lightcoral;
+    }
+    .blue{
+        background-color: lightblue;
+    }
+    .green{
+        background-color: lightgreen;
+    }
+    .text-danger {
+        color: red;
+    }
+
+    .d-none {
+        display: none;
+    }
+    .absolute {
+        position: absolute;
+        width: 100px;
+        height: 50px;
+        top: 20px;
+        left: 20px;
+        background-color: lightblue;
+    }
+
+</style>
+<body>
+    <div class="block red"> About Us</div>
+    <div class="block blue">Our Service</div>
+    <div class="block green">Testimonials</div>
+    <div class="relative blue">Header</div>
+    <div class="relative red">Subheader</div>
+    <div class="relative  green">Footer</div>
+
+    <br><br><br><br><br>
+    <div class="absolute-parent" style="position:relative; height: 100px; border: 1px solid;" >
+        <div class="absolute blue">
+            Overlay Content
+        </div>
+    </div>
+    <div style="margin-top: 10px;position: relative;">
+        <input type="text">
+        <i class="icon" style="position: absolute; left: 130px; cursor: pointer;">Show</i>
+    </div>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html, body{
+            padding: 0;
+            margin: 0;
+        }
+        .content-atas {
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            align-items: center;
+            gap: 20px;
+            background-color: white;
+            margin-top: 50px;
+            position: absolute;
+            z-index: 1;
+
+        }
+        .navbar{
+            display: flex;
+            gap: 20px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        li{
+            list-style: none;
+        }
+        .wrapper1{
+            display: flex;
+        }
+        .wrapper{
+            background-image: url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAPDw0QDw8NDw8PDQ0NDQ8PDQ8NDQ0NFREWFhURFRMYHSggGBolGxUVITEhJSkrLi4uFx8zODgtNygtLisBCgoKDg0OFRAQFysdFRkrLS0rKysrLS0rKystLS0rKystLS0tLSstLS0rListLS0tKystKzcrLTcrLS0tKysrK//AABEIALcBEwMBIgACEQEDEQH/xAAaAAACAwEBAAAAAAAAAAAAAAACAwABBAUG/8QAKxAAAgIBAwQCAgIBBQAAAAAAAAECAxEEEiETMVFhFEEFoXGRgSNCwdHh/8QAGQEBAQEBAQEAAAAAAAAAAAAAAAECAwQF/8QAIBEBAQEBAAMAAwADAAAAAAAAAAERAgMSIRMxQQQyUf/aAAwDAQACEQMRAD8A9XK9IW9T6MrZUon3fV1PnrvCEy1kmL6ZewZFwErJMHDHRgOhUXVYtrLVZ0IUehqo9GfY1zlWW9OzodEOECeya5ToZXxmzs9JF9ND2NcN6bAL0x3HQiugvBfY1xPjMt6VnYlSA6i+xrjvTsF0nXlT6A+P6Grrk9Ip1nZWm9Cp6UumuVtJsOhLTonxxq6wqovpG+Na8BbENHP6TL6ZtkkKnEGs20sbsJKBQvISmC4lYA0JhxM0WPhIiGbUDKsjZakyBewgxsgGnpFdIfkigyayQ6wVUbVUEqCexrJCs0Qqx9GmuhGiFaMXo1khU/A+NGTbRRuZ0FCNazj/AD9nHryYjiPTev0KlUzq3XOXpeDNJF56v9GDYynE2uIDiblGZRCGOJTia0CA4jNpW0AVEvYUXkom1ASqyHkJECPjoVKh+DaRourrnOoXKs6TgC60X2NcyVLKdJ0ZVi3Wa9l1iVJbpfg3qobGpfZPY1yPjgT053Okhc6Ex7prhOktROrPSiviMvtF1hSC2M3R0mC3px7Q1jUCGxUkGmtKRZCJGNRaQUUUHEyg4ofBCYj4GKOhp1hL+xepnljaXwv4Qi7uzhP2pLFyDYEkdYgGAw2C0bgBkwEyjQHBMBEAW4lbBuCYGhW0JB4JgACwsFYAraVtDIADiVsGFACokCIBRC2iYAFom0sgA4I0EQBewgwg0Zo5DRCy0WEgQkQMiNiJQyLM0btNZ9f0MuhnlGKMjRXe17OV5+7AtoBofK1P/b+xU36wWaFNAtBsFmwDBCZRoUWQgVRCyAQhCAQhCAQhCAUUyyAUiyFbgLKYPVXkp3IoIgHVRFMIMjKyU2gLyWK3IgELKSCQEwWiEQBINMWEiBqYakIyWpGcD9xTkL3EyMBNlNg5KyXBbByRgtFBZLASDUQqELwVgaIQmCYApsrcEwcAVlhEIBAJTwSYvBYJKbYDQ2MS3AumMzgDtNLRFFF1WdQYe0a4lMagEmU4gyvFy1aElMM2lmf5qIXKuNxaKJkwyItAbkV1o+RgYWJeoj5A+UhlXGpEM0dShqtXkYuU3ISQCY+pGOusdOfHaXKIGDU4CpVYJz3Drx2FFwSf2ZNTa84QVFqxz3yvvHGPBuy4nHH/AF0al3X0+4TqxyKouXlD7Jnntuu/rATaLjDPHjwUsdyPURXH3394G3+HrBPT8PDfH7Mz4NHz6/OGZ5aqEnj9muL1/Y598T+KbKBsml7F/IX2d444cTItWp9gd68jDDJMXvAnYjLbd4ZZyY3dRIVZqDnS1ImWpZucK6Er/YD1Ps5c72LdjNeo7UNX5E3arP8A0c6FgfceoKd7ESmx6ryKlUyhG9kGdIhR27NV/Bner7mKVjFyZicwxtnq35ESvYgiNYp8bS3YJwUBqjcaKL+xzg4zFiu/TajZB/Z5yqx+R8dVLtlnn78W/p1nb0UZoJnEo1vl8oKz8nzhvC55Sy+xy/D1rXvBfkHHKax7MMr8CZ6jIic8nq54yY43pqep4znnPb/0nzpeTGlkvps16xNrdH8lLlZxlYfsXLUe/wBmbosvayTmLtPjfngjmwK6jR0HgWyLlL6r8sHrMLpC5VMsxirWoaI9QweiyKsvwW72xcp5GKgZTSsvcm1h4w8Yljhk0xkkjVoq6mrOpKcf9N7MRTTkGtPkv4pLZfmrlZYVShtsSTjuai5JOLkvrBndbOpHTfXP/AS03oTpMcyNLHRrZ0YUILoD3GOEcIvbk2dAioJ7IydNENfRIT2HEYC5DcSkjoqYGwiVCGTTXVgAVWA6za0kKkyaRklW0ComzbkOFGResbnLNWhkq2zoR0yQu6KXZGPybWvRzmhViZ1I6f7aAnp0WdxPRz662aa9M2NhWzoaWCfddid94vPDnx0b8GmrRvJ2qqkOjSvB5uv8iuk4kcmOgyuRUPx2WzvKoKurDOX56WRx4/iHxhjpaTCx4Ozgz3ziu7RPy9WpK4NtHL4ETpxydWyUXk5+r4eEerjq1zvLM4ApItsE7Jguz4IXFDYwM243OQ1s0Kbw19PGf8E6XCeVznhPlYDhA5XqNzkdFWTW9ImDRE6mnqym28Y/Z5u/JZfi9ZJ9cOyjayth09XVlZX0YMHfjv2jzd85SXELAxorBvWS9pYeCAeejVkbHTm6vTjdmDrexz66MDthqaQGVnA9tGWaM0jo3Qwc69YZrmrB1muqeDFBj48k6jrzWx2oqElJiVWXFNHLI39apQ44E2IJT4AzkkVcTRBNBaes0qCMddLgtPb9GqMzFGOGPUjh1JVa4zDjIyRkHC5eTneUsOtuUU8nA1Grbb/k26+5c+0cZs9Pg8fzU/TXXb99xOoll5AUuAWd5PoUw4R5LURkYFtT1NscW8xjtXHGc4f3yNjAGuBphA49dY3IGNQ+ukOEDRXE8/XbS6qzRFYBghiOFuufV0q/szly7nR1c+Dms9Xgnxx8l/UUQsh3c1EIQoSkLtlgaZNXLDNQJ1F/vsZ+vlme+zLBgd5z8HQjflYYjUTyRNCJvngkiw2o2UoyUo3UIx27ctEEHKGSkWpHCugekK6fJqD2D2wxdCwhsnyAngs5VVpjEwEXJ8EUrU37cLyY46nGcsy6u172ZW8np48UxzvTZqNXu7dhMBUUNgjpkk+JPowiQjkcoGLW8VXEbGBdcDRXA5ddNSKrgaq6w6ajVCs83fa24XCA2EBiiMjE465ddgURN1mHg0tC9TUnHhrL+jXOb9Y1zb5ZYgbGW2WWs4fZ9mBbLLbxjnt49Ht5+OVv0JCENIhCEASZNauDWIvjlM3P2OFahe40aiOGzM0emKOMg4oSh0BVjTWzVXMxQY6Mjn1NdJW1TLUzIpsJWHP1b9m+FgxWGCNg1WGLysrapBxZkhaM6hzvLWtG4GyQpSL3JkxXO11Ly5IyJHXsjldzn2xSPRx38xz6gIoZEVuLduDVhsjTF4GQsRgdpStJ6J7uzWaakcWrV4+zbR+QX2cO/H06TuO5TE0GPS6mMsYaN9co4efHB4epZfrHdCgosDJEyM4ZITYg8lMsJ8cy+HIp/v7OhZA59qw2evx9az3z/QlEIdHMSm/X9EBIAoGZCHRHM1Uc5ZhlEhDtz+lA0FFlENqbFjoshDNag0WQhhoSYxMhDNag4sNSIQzY0PeUQhlS5yZjtbIQ6cMdfop5IUQ6uabS1BkISkhkKRyoZCHPrquk5mH0xa7PB0tLbOPd5IQ8/k+txr6/tjK7SEPPZGsOUxhCHGudKmYNR3KIejw/tO/9SiiEPQ4IQhAP/9k=);
+            background-repeat: no-repeat;
+            background-size: cover;
+            width: 100vh;
+            height: 100vh;
+            text-align: start;
+            padding-left: 50px;
+            position: relative;
+            padding-top: 30vh;
+        }
+        button{
+            background-color: green;
+            width: 150px;
+            color: white;
+            height: 40px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .button2{
+            background:transparent ;
+            color: black;
+        }
+        button:hover{
+            background-color: rgb(0, 153, 255);
+        }
+    </style>
+</head>
+<body>
+    <div class="all-content">
+        <div style="display: flex; justify-content: center;">
+            <div class="content-atas">
+                <img src="../HTML1/assets/img/template web 3/logo.png" alt="">
+                <ul class="navbar">
+                    <li>home</li>
+                    <li>About</li>
+                    <li>Treatment</li>
+                    <li>Blog</li>
+                    <li>Contact</li>
+                </ul>
+                <button>Make Appoinment</button>
+            </div>
+        </div>
+        <div class="wrapper1">
+            <div class="wrapper">
+                <h1>A brighter dental care experienced</h1>
+                <p>__________</p>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Porro et saepe deleniti, vel consectetur ipsa magni ullam tempore inventore laboriosam, nesciunt quasi soluta esse corrupti explicabo cum optio, maiores beatae!</p>
+                <button class="button2">Make a Appoinment</button>
+            </div>
+            <div class="wrapper2">
+                <img src="../HTML1/assets/img/template web 3/img.jpg" alt="" style="height: 100vh; width: 100vh; background-size: cover;">
+            </div>
+        </div>
+    </div>
+</body>
+</html>

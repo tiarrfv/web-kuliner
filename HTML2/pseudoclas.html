@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    button{
+        height: 40px;
+        width: 90px;
+        border-radius: 5px;
+        background-color: rgb(0, 255, 0);
+        transition: transform .2s;
+        cursor: pointer;
+    }
+    button:hover{
+        background-color: aqua;
+        -ms-transform: scale(1.5); /* IE 9 */
+        -webkit-transform: scale(1.5); /* Safari 3-8 */
+        transform: scale(1.5);
+    }
+    .semua{
+        background-color: aquamarine;
+        height: 250px;
+        width: 450px;
+    }
+    h1{
+        text-align: center;
+        justify-content: center;
+        background-color: aqua;
+        height: 50px;
+    }
+    .nama{
+        display: flex;
+        padding-bottom: 10px;
+        /* justify-content: center; */
+        text-align: left;
+    }
+    .username label{
+        text-align: center;
+        justify-content: center;
+    }
+    .email{
+        display: flex;
+        padding-bottom: 10px;
+        /* justify-content: center; */
+        text-align: left;
+    }
+    .gender{
+        text-align: left;
+        /* justify-content: center; */
+    }
+    label {
+        width: 200px;
+    }
+    input:focus{
+    outline: none;
+    }
+    .tombol{
+        text-align: center;
+    }
+</style>
+<body>
+    <div>
+        <button>Login</button>
+    </div>
+    <br> <br> <br> <br> <br>
+
+
+    <div class="semua">
+        <h1>Halaman Login</h1>
+        <div class="nama">
+            <label for="">Nama Lengkap :</label>
+            <div class="username">
+                <label for="">
+                    <input type="text" placeholder="Masukan Nama Anda">
+                </label>
+            </div>
+        </div>
+        <div class="email">
+            <label for="">Email :</label>
+            <div class="emaill">
+                <input type="email" placeholder="Masukan Email">
+            </div>
+        </div>
+        <div class="nama">
+            <label for="">JK</label>
+                <select name="" id="">
+                    <option selected disabled hidden>Pilih Gender</option>
+                    <option value="">Male</option>
+                    <option value="">Female</option>
+                </select>
+        </div>
+        <div class="tombol">
+            <button type="submit">Submit</button>
+        </div>
+    </div>
+</body>
+</html>
